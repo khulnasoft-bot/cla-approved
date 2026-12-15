@@ -45,7 +45,7 @@ Current pre-approved bots include:
 - `allcontributors[bot]`
 - `mergify[bot]`
 - `coderabbitai[bot]`
-- `khulnasoft`
+- `khulnasoft-bot`
 
 To request an addition, open a pull request updating `cla-approved-bots.yml` and `cla-approved-bots.json` with the bot name and reason.
 
