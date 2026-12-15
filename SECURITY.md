@@ -4,10 +4,10 @@
 
 If you discover a security vulnerability related to this repository or the KhulnaSoft CLA process, please report it privately.
 
-- **Preferred:** Use GitHub Security Advisories for this repository (Security tab → “Report a vulnerability”), if enabled.
-- **Alternative:** Contact the KhulnaSoft maintainers through the organization’s official security contact channel.
+- **Preferred (private):** [GitHub Security Advisory](https://github.com/khulnasoft-bot/cla-approved/security/advisories/new) for this repository.
+- **If private advisories are unavailable:** contact the maintainers via [khulnasoft-bot](https://github.com/khulnasoft-bot) and request a private reporting channel before sharing details.
 
-Please do not open a public issue for security vulnerabilities.
+Please do not post vulnerability details in a public issue.
 
 ## What to include
 

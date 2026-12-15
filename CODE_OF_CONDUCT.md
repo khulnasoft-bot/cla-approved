@@ -25,7 +25,7 @@ Examples of unacceptable behavior include:
 
 Project maintainers are responsible for clarifying standards and may take appropriate corrective action in response to unacceptable behavior.
 
-To report an incident, please use the [private security advisory form](https://github.com/khulnasoft-bot/cla-approved/security/advisories/new) for this repository (preferred for sensitive reports). For non-sensitive conduct questions, open an issue at [khulnasoft-bot/cla-approved](https://github.com/khulnasoft-bot/cla-approved/issues). All reports will be reviewed and handled respectfully.
+To report an incident, please use the [private security advisory form](https://github.com/khulnasoft-bot/cla-approved/security/advisories/new) for this repository (preferred for sensitive/private reports). If private advisories are unavailable, contact the maintainers via [khulnasoft-bot](https://github.com/khulnasoft-bot) to request a private reporting channel before sharing details. For non-sensitive conduct questions, open an issue at [khulnasoft-bot/cla-approved](https://github.com/khulnasoft-bot/cla-approved/issues). All reports will be reviewed and handled respectfully.
 
 ## Attribution
 
