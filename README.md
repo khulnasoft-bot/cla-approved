@@ -25,6 +25,29 @@ If you were asked to sign a CLA:
 - Configure the CLA Assistant for the target organization/repository.
 - Ensure the CLA gist/document used by CLA Assistant is current.
 - Review signature records and CLA status from the CLA Assistant dashboard.
+- Keep the pre-approved bot list up to date in [`cla-approved-bots.yml`](./cla-approved-bots.yml).
+
+## Pre-approved bots
+
+Some automation accounts do not need to sign a CLA. When a pull request is opened by a pre-approved bot, the CLA check should treat the account as approved automatically.
+
+The canonical list is maintained in [`cla-approved-bots.yml`](./cla-approved-bots.yml).
+
+Current pre-approved bots include:
+
+- `dependabot[bot]` / `dependabot-preview[bot]`
+- `renovate[bot]`
+- `github-actions[bot]`
+- `github-advanced-security[bot]`
+- `greenkeeper[bot]`
+- `snyk-bot`
+- `imgbot[bot]`
+- `allcontributors[bot]`
+- `mergify[bot]`
+- `coderabbitai[bot]`
+- `khulnasoft-bot`
+
+To request an addition, open a pull request updating `cla-approved-bots.yml` with the bot name and reason.
 
 ## Related
 
