@@ -2,7 +2,7 @@
 
 This repository is used by KhulnaSoft to manage Contributor License Agreement (CLA) approvals for GitHub contributions.
 
-It works alongside the [KhulnaSoft CLA Assistant](https://github.com/khulnasoft-bot/cla-assistant) to track and verify that contributors have signed the required CLA before their pull requests are merged.
+It works alongside the [KhulnaSoft CLA Assistant](https://github.com/khulnasoft/cla-assistant) to track and verify that contributors have signed the required CLA before their pull requests are merged.
 
 ## How it works
 
@@ -45,13 +45,13 @@ Current pre-approved bots include:
 - `allcontributors[bot]`
 - `mergify[bot]`
 - `coderabbitai[bot]`
-- `khulnasoft-bot`
+- `khulnasoft`
 
 To request an addition, open a pull request updating `cla-approved-bots.yml` with the bot name and reason.
 
 ## Related
 
-- [khulnasoft-bot/cla-assistant](https://github.com/khulnasoft-bot/cla-assistant) — KhulnaSoft CLA Assistant deployment
+- [khulnasoft/cla-assistant](https://github.com/khulnasoft/cla-assistant) — KhulnaSoft CLA Assistant deployment
 - [cla-assistant/cla-assistant](https://github.com/cla-assistant/cla-assistant) — upstream CLA Assistant project
 
 ## Support
