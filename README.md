@@ -31,7 +31,7 @@ If you were asked to sign a CLA:
 
 Some automation accounts do not need to sign a CLA. When a pull request is opened by a pre-approved bot, the CLA check should treat the account as approved automatically.
 
-The canonical list is maintained in [`cla-approved-bots.yml`](./cla-approved-bots.yml).
+The canonical list is maintained in [`cla-approved-bots.yml`](./cla-approved-bots.yml) (human-readable) and [`cla-approved-bots.json`](./cla-approved-bots.json) (machine-readable).
 
 Current pre-approved bots include:
 
@@ -47,7 +47,28 @@ Current pre-approved bots include:
 - `coderabbitai[bot]`
 - `khulnasoft`
 
-To request an addition, open a pull request updating `cla-approved-bots.yml` with the bot name and reason.
+To request an addition, open a pull request updating `cla-approved-bots.yml` and `cla-approved-bots.json` with the bot name and reason.
+
+### Activate the allowlist in CLA Assistant
+
+CLA Assistant does **not** read this repository automatically. The bot names must be loaded into each linked org/repo allowlist (`allowListPattern`).
+
+**Option A — CLA Assistant UI (quick):** in the CLA Assistant dashboard, edit the linked org/repo and add the bot logins to the allowlist field (comma-separated), e.g. `*[bot],khulnasoft-bot`.
+
+**Option B — Sync script (self-hosted MongoDB):** run [`scripts/sync-allowlist.py`](./scripts/sync-allowlist.py) against the CLA Assistant database:
+
+```sh
+pip install pymongo
+MONGODB_URI="mongodb://user:pass@host:27017/cla_assistant" \
+  python3 scripts/sync-allowlist.py --org khulnasoft
+```
+
+Use `--repo owner/name` for a specific repo (repeatable). Add `--dry-run` to preview.
+
+**Option C — GitHub Action:** configure repo variables/secrets and run the “Sync CLA bot allowlist” workflow:
+- `MONGODB_URI` (secret): CLA Assistant MongoDB connection string
+- `CLA_ORG` (variable): comma-separated org logins to update (e.g. `khulnasoft`)
+- `CLA_REPOS` (variable): comma-separated `owner/repo` targets (optional)
 
 ## Related
 
